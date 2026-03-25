@@ -1,0 +1,20 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+Machine learning is a subset of AI where systems learn from data without being explicitly programmed.
+Deep learning uses neural networks with many layers to learn complex patterns from data.
+Natural Language Processing (NLP) allows computers to understand and generate human language.
+Large Language Models (LLMs) are trained on massive text datasets to generate human-like text.
+RAG stands for Retrieval-Augmented Generation, a technique that combines search with AI text generation.
+In RAG, relevant documents are first retrieved based on a query, then fed to an LLM to generate an answer.
+Vector embeddings convert text into numerical arrays that capture semantic meaning.
+Cosine similarity is a metric used to measure how similar two vectors are to each other.
+FAISS is a library developed by Meta for efficient similarity search in large vector collections.
+Python is the most popular programming language for AI and machine learning projects.
+TensorFlow and PyTorch are the two leading deep learning frameworks used by researchers and engineers.
+Transformers are neural network architectures that use attention mechanisms to process sequential data.
+BERT is a transformer model by Google trained to understand bidirectional context in text.
+GPT (Generative Pre-trained Transformer) is a series of language models developed by OpenAI.
+Claude is an AI assistant developed by Anthropic, designed to be helpful, harmless, and honest.
+Anthropic was founded in 2021 with a focus on AI safety research and developing safe AI systems.
+Sentence Transformers is a Python library that produces dense vector representations of sentences.
+NumPy is a fundamental Python library for numerical computing and array operations.
+The dot product of normalized vectors equals cosine similarity and is used for fast retrieval.
